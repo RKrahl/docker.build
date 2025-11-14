@@ -13,7 +13,7 @@ RUN zypper --non-interactive install \
 
 COPY macros.python /etc/rpm/macros.python
 
-ENV RPM_TOPDIR /usr/src/packages
+ENV RPM_TOPDIR=/usr/src/packages
 
 RUN groupadd abuild && \
     useradd -g abuild -c "Build user" -d $RPM_TOPDIR abuild && \
