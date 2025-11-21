@@ -1,17 +1,12 @@
-FROM rkrahl/opensuse:15.6
+FROM rkrahl/opensuse:16.0
 
 RUN zypper --non-interactive refresh
-
-RUN zypper --non-interactive removelock python3-base
 
 RUN zypper --non-interactive install \
 	build \
 	python-rpm-macros \
-	python3-base \
 	rpm-build \
 	sudo
-
-COPY macros.python /etc/rpm/macros.python
 
 ENV RPM_TOPDIR=/usr/src/packages
 
