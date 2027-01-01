@@ -1,4 +1,4 @@
-FROM rkrahl/opensuse:16.0
+FROM rkrahl/opensuse:16.1
 
 RUN zypper --non-interactive refresh
 
